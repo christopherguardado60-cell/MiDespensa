@@ -1,0 +1,18 @@
+{
+  "ConnectionStrings": {
+    "Default": "Server=localhost,1433;Database=MiDespensa;User Id=sa;Password=MiDespensa123!;TrustServerCertificate=True;"
+  },
+  "Jwt": {
+    "Key": "ESTA_ES_UNA_CLAVE_SUPER_SECRETA_Y_LARGA_PARA_EL_TOKEN_12345",
+    "Issuer": "MiDespensa",
+    "Audience": "MiDespensaUsers",
+    "ExpiresMinutes": 60
+  },
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*"
+}
